@@ -1,0 +1,7 @@
+# One row per edition of HiPChips. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2022	1	isca	June 19, 2022	New York, NY, USA	https://hipchips.github.io/isca2022/
+2	2023	2	hpca	February 26, 2023	Montreal, Canada	https://hipchips.github.io/hpca2023/
+3	2023	3	isca	June 17, 2023	Orlando, FL, USA	https://hipchips.github.io/isca2023/
+4	2024	4	micro	November 2-6, 2024	Austin, TX, USA	https://hipchips.github.io/micro2024
+5	2025	5	micro	October 18-22, 2025	Seoul, Korea	https://hipchips.github.io/micro2025

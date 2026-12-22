@@ -1,0 +1,21 @@
+# HiPChips 2023 (3rd HiPChips), held with ISCA 2023
+# source: https://hipchips.github.io/isca2023/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd} [organizer]; Dharmesh Jani {Dharmesh Jani Dblpchexhdag} [organizer]; Peipei Zhou {Peipei Zhou Dblpbfaxjedg} [organizer]
+@session Programme | 
+@keynote Modular, Distributed, and Hybrid Systems with Quantum Chiplet | Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+@invited High Performance Die-to-Die PHYs for Chiplets | Syrus Ziai
+@invited Enable large scale computing with 3D optical chiplet interconnect | Huaiyu Meng {Huaiyu Meng Dblpccfxefgi}
+@keynote Chiplet-Package Co-Design CAD Tools for Heterogeneous-System-in-Package (HeSiP) | Yarui Peng {Yarui Peng Dblpgfxbajhi}
+@invited Large Scale Generative Inference Acceleration with Chiplets and In-Memory Compute | Jayaprakash Balachandran {Jayaprakash Balachandran Dblpbcbxdcie}
+@invited Chiplet Usecases in Consumer Electronics: Opportunities and Challenges | Sunil Gupta
+@keynote Physical Assurance of Microelectronics from Chiplets to Systems | Navid Asadizanjani {Navid Asadizanjani Dblpbdfxfdjg}
+@invited Introducing ACC 1.0: Advanced Cost-driven Chiplet Interface Standard | Kaisheng Ma {Kaisheng Ma Dblpbddxeafd}
+@invited Monitoring High Density D2D Interconnect | Nir Sever {Nir Sever Dblpeajxidii}
+@invited A chiplet based SmartNIC platform using an open die to die standard (BoW) | Suresh Subramaniam
+@invited CXL-enabled systems start their roots on a die! | Siamak Tavallaei {Siamak Tavallaei Dblpedaxgibc}
+@invited Chiplet Security Threat Analysis | Durgesh Srivastava {Durgesh Srivastava Dblpcaxbbbhi}
+@invited Universal Chiplet Interconnect Express (UCIe): An open standard approach for constructing future SoCs | Debendra Das Sharma {Debendra Das Sharma Dblphjxceaa}
+@invited New and Open Chiplet Ecconomy | Bapi Vinnakota {Bapi Vinnakota Dblpdbxfchb}

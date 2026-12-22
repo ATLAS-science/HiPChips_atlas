@@ -1,0 +1,22 @@
+# HiPChips 2025 (5th HiPChips), held with MICRO 2025
+# source: https://hipchips.github.io/micro2025 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Chester Park {Chester Park Dblphexigae} [organizer]; Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd} [organizer]; Dharmesh Jani {Dharmesh Jani Dblpchexhdag} [organizer]
+@session Programme | 
+@keynote Chiplet-Based Architectures for Next-Generation Automotive Systems | Arindam Mallik {Arindam Mallik Dblphaxciif}
+@invited Design space exploration with reinforcement learning for multi-die dataflows based on network simulator NetTLMSim | Fitzgerald Park {Fitzgerald Park Dblpdhxbaijbyb}
+@invited Democratizing the Chiplet Ecosystem | Anu Ramamurthy
+@invited D2D interconnects for Wearable devices | Dinesh Patil {Dinesh Patil Dblpejxeajd}
+@keynote The Rapid and Continued Evolution of Chiplet Technologies | Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
+@invited Challenges of Chiplet for Mobile Application | Kyoungmin Lee
+@invited Building Chiplet Ecosystem: Introducing Polar Bear Hub, NPU and GPU Dies | Kaisheng Ma {Kaisheng Ma Dblpbddxeafd}
+@keynote Scalable 3D Compute-in/near-Memory Systems with Reusable Active Interposer | Chixiao Chen {Chixiao Chen Dblpbcfxcefc}
+@invited UALink update | Doyoung Kim
+@invited Why need chiplet technology and how to implement for AI-driven memory applications? | Minsoon Hwang {Minsoon Hwang Dblpbdaxcecd}
+@invited Chiplet Unleashed: The Hidden Cost of D2D in AI Accelerators | Olivia Wu
+@keynote UCIe 3.0: Chiplet Innovation with a backwards compatible open standard | Debendra Das Sharma {Debendra Das Sharma Dblphjxceaa}
+@invited High Bandwidth Flash Implication to AI Workloads | Mahesh Maddury {Mahesh Maddury Dblpdihxafhe}
+@panel Democratizing the chiplet architecture: what are the challenges? | Chester Park {Chester Park Dblphexigae} [moderator]; Arindam Mallik {Arindam Mallik Dblphaxciif} [panelist]; Minsoon Hwang {Minsoon Hwang Dblpbdaxcecd} [panelist]; Gabriel H. Loh {Gabriel H. Loh Dblpadxchic} [panelist]; Chixiao Chen {Chixiao Chen Dblpbcfxcefc} [panelist]; Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd} [panelist]; Olivia Wu [panelist]
+@talk AI Computing Morphability vs. Sustainability: from chiplet, server, to super node | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd}
