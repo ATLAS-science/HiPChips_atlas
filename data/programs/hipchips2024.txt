@@ -1,0 +1,25 @@
+# HiPChips 2024 (4th HiPChips), held with MICRO 2024
+# source: https://hipchips.github.io/micro2024 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd} [organizer]; Peipei Zhou {Peipei Zhou Dblpbfaxjedg} [organizer]; Dharmesh Jani {Dharmesh Jani Dblpchexhdag} [organizer]; Chester Park {Chester Park Dblphexigae} [organizer]; Prudhvi Nethi [organizer]
+@session Programme | 
+@keynote The Evolution and Impact of Digital Computing Demand on the Semiconductor Industry | Arindam Mallik {Arindam Mallik Dblphaxciif}
+@invited Pre-RTL Simulation Based Design Space Exploration for Multi-chiplet Dataflows | Fitzgerald Park {Fitzgerald Park Dblpdhxbaijbyb}
+@invited Interconnection Network Architecture based on Advanced Packaging: From Chiplets to Systems | Kaisheng Ma {Kaisheng Ma Dblpbddxeafd}
+@invited CHIPS NAPMP: Leveraging Advanced Packaging for Chiplets | Bapi Vinnakota {Bapi Vinnakota Dblpdbxfchb}
+@keynote AI for 3D Heterogeneous Integration of Everything: Digital, Analog, RF, Photonics, and beyond | David Z. Pan {David Z. Pan Dblppxdavidzhigangpan}
+@invited Silicon Dreams: Towards the AI Singularity | Dharmesh Jani {Dharmesh Jani Dblpchexhdag}
+@invited Overcoming Manufacturing and Packaging Challenges for Chiplet Integration: A Small Company's Perspective | Durgesh Srivastava {Durgesh Srivastava Dblpcaxbbbhi}
+@invited Connecting XPUs using Optical Compute Interconnect Chiplets | Saeed Fathololoumi {Saeed Fathololoumi Dblpcgfxbcei}
+@keynote Ultra Accelerator Link (UALink) | Nathan Kalyanasundharam {Nathan Kalyanasundharam Dblpfixihj}
+@invited UCIe 2.0: Progress towards open chiplet ecosystem | Debendra Das Sharma {Debendra Das Sharma Dblphjxceaa}
+@invited Cross-Layer Co-Design and Design Automation Toward Reconfigurable, Robust, and Secure Heterogeneous Electronic-Photonic AI | Jiaqi Gu {Jiaqi Gu Dblpbehxbbjayc}
+@invited TACOS: Topology-Aware Collective Algorithm Synthesizer for Diverse AI Platforms | Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+@invited Hardware Diagnostics: Spanning Hardware Lifecycle for Silicon through Clusters | Venkat Ramesh {Venkat Ramesh Dblpdhhxdhcd}
+@keynote Advanced Packaging Technology for Chiplet and Heterogeneous Integration | Lihong Cao {Lihong Cao Dblpbbjxjcdc}
+@invited InC2: Design of Interconnection Systems for Composable Chiplet Architectures | Srikant Bharadwaj {Srikant Bharadwaj Dblpcdcxabdh}
+@invited 3D Chiplet Technologies for AR Applications | Koichi Yamaguchi {Koichi Yamaguchi Dblphixcbjd}
+@invited Using NVIDIA MATHS for Silicon Lifecycle Management: From Wafer Probe to In-System Test and RMA | Mahmut Yilmaz {Mahmut Yilmaz Dblpdaxdcgd}
+@talk Polymorphic Architecture: from chiplets to large-scale computing clusters | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd}

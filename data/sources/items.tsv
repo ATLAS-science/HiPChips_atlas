@@ -1,0 +1,97 @@
+# One row per programme item of HiPChips. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://hipchips.github.io/isca2022/
+2022	talk	Organizing committee	Weifeng Zhang [organizer]#19/949-3;Dharmesh Jani [organizer]#274/7306;Michael B. Taylor [organizer]#09/3568;Yuan Xie [organizer]#x/YuanXie	https://hipchips.github.io/isca2022/
+2022	session	Programme		https://hipchips.github.io/isca2022/
+2022	keynote	Memory Centric Computing	Onur Mutlu#m/OnurMutlu	https://hipchips.github.io/isca2022/
+2022	talk	Chiplet-based Waferscale Computing	Rakesh Kumar#98/4371-2	https://hipchips.github.io/isca2022/
+2022	talk	OCP Open Domain Specific Architecture (ODSA): Approach to Creating Open Chiplet Ecosystem under OCP	Bapi Vinnakota#31/5271;Dharmesh Jani#274/7306	https://hipchips.github.io/isca2022/
+2022	talk	OCP ODSA's Bunch of Wire (BoW) Interface for Die to Die Applications	Bapi Vinnakota#31/5271;Elad Alon#59/5561;Jayaprakash Balachandran#121/3284	https://hipchips.github.io/isca2022/
+2022	talk	Redefining Computing Architecture Boundaries with Off-Package Chiplets - An Energy Centric Computing Perspective	Allan Cantle#72/5495	https://hipchips.github.io/isca2022/
+2022	talk	HALO: a compiler framework for heterogeneous chiplet architectures with near-zero interconnect latencies	Weiming Zhao#56/3034;Weifeng Zhang#19/949-3	https://hipchips.github.io/isca2022/
+2022	keynote	The Case for a Universal Chiplet Revolution	Cliff Young#64/1248;Rohit Mittal#33/396	https://hipchips.github.io/isca2022/
+2022	talk	HPC/AI system opportunity with integrated photonics chiplets	Eduard Roytman#96/10350	https://hipchips.github.io/isca2022/
+2022	talk	What is the right Die-to-Die Interface? A Comparison Study	Shahab Ardalan#95/3572;Bapi Vinnakota#31/5271;Tawfik Arabi#47/8745;Elad Alon#59/5561	https://hipchips.github.io/isca2022/
+2022	talk	Heterogeneous Chiplet-based Architecture for In-Memory Acceleration of DNNs	Gokul Krishnan#151/1165;Yu Cao#68/6563-1	https://hipchips.github.io/isca2022/
+2022	talk	Dual-Stripline Configuration for Efficient Signal Routing in the Bunch-of-Wires (BOW) Interface	Shalabh Gupta#18/742	https://hipchips.github.io/isca2022/
+2022	talk	Design Space for Chiplet IO	Ken Chang#42/10254	https://hipchips.github.io/isca2022/
+2022	talk	Software-defined Design for Systems of Chiplets	Duncan W. Haldane#123/6736	https://hipchips.github.io/isca2022/
+2022	keynote	Chiplet's March to the 3D V-Cache and Beyond	John J. Wuu#36/10255;Raja Swaminathan#316/3184	https://hipchips.github.io/isca2022/
+2022	talk	Configurable IO Chiplet Architecture	Rishi Chugh#	https://hipchips.github.io/isca2022/
+2022	talk	Hyperscaler use cases and challenges for heterogeneous integration	Ravi Agarwal#131/8235;Dharmesh Jani#274/7306	https://hipchips.github.io/isca2022/
+2022	talk	Glass Interposer Integration of Logic and Memory Chiplets: PPA and Power/Signal Integrity Benefits	Sung Kyu Lim#58/2235;Ravi Agarwal#131/8235	https://hipchips.github.io/isca2022/
+2022	talk	Chiplets and Sustainability	Srilatha Manne#87/5027;Carole-Jean Wu#26/9655	https://hipchips.github.io/isca2022/
+2022	keynote	Chiplets open the world of collaboration	Bob Brennan#99/923	https://hipchips.github.io/isca2022/
+2022	talk	Cost-Aware Exploration for Chiplet-Based Architecture with Advanced Packaging Technologies	Tianqi Tang#160/1616-1;Yuan Xie#x/YuanXie	https://hipchips.github.io/isca2022/
+2022	talk	Designing and Pathfinding Scale-out Chiplet Based Systems	Puneet Gupta#06/1383-1	https://hipchips.github.io/isca2022/
+2022	talk	Using In-Chip Monitoring and Deep Data Analytics for High Bandwidth Die-to-Die Characterization	Alex Burlak#241/8534	https://hipchips.github.io/isca2022/
+2022	talk	High-Bandwidth Density, Energy-Efficient, Short-Reach Signaling that Enables Massively Scalable Parallelism	John Wilson#26/2953	https://hipchips.github.io/isca2022/
+2022	talk	The Road to Data Center Power Efficiency	Tawfik Arabi#47/8745;Anshuman Mittal#	https://hipchips.github.io/isca2022/
+2023	session	Organizers		https://hipchips.github.io/hpca2023/
+2023	talk	Organizing committee	Weifeng Zhang [organizer]#19/949-3;Dharmesh Jani [organizer]#274/7306;Vijay Janapa Reddi [organizer]#88/2610	https://hipchips.github.io/hpca2023/
+2023	session	Programme		https://hipchips.github.io/hpca2023/
+2023	talk	Chiplets for AI/ML: challenges and opportunities	Dharmesh Jani#274/7306	https://hipchips.github.io/hpca2023/
+2023	invited	Optical Network-on-Chip for large scale chiplet architectures	Huaiyu Meng#225/4568	https://hipchips.github.io/hpca2023/
+2023	invited	A Scalable Methodology for Designing Efficient Interconnection Network of Chiplets	Kaisheng Ma#133/4053	https://hipchips.github.io/hpca2023/
+2023	invited	Challenges and Obstacles to Overcome to Reach Chiplet Nirvana	Nathan Kalyanasundharam#58/879;John J. Wuu#36/10255	https://hipchips.github.io/hpca2023/
+2023	invited	Building Heterogeneous Chiplets with AMBA Interconnects	Jeff Defilippi#	https://hipchips.github.io/hpca2023/
+2023	invited	Universal Chiplet Interconnect Express (UCIe): An open standard for innovations at the package level	Debendra Das Sharma#79/2400	https://hipchips.github.io/hpca2023/
+2023	invited	Next Generation Co-Packaged Optics for Future Disaggregated AI System	Sajjad Moazeni#145/5401	https://hipchips.github.io/hpca2023/
+2023	invited	Establishing a New Open Chiplet Economy	Cliff Grossner#	https://hipchips.github.io/hpca2023/
+2023	talk	Enabling Polymorphic AI Architecture via Composable Chiplet Technologies	Weifeng Zhang#19/949-3	https://hipchips.github.io/hpca2023/
+2023b	session	Organizers		https://hipchips.github.io/isca2023/
+2023b	talk	Organizing committee	Weifeng Zhang [organizer]#19/949-3;Dharmesh Jani [organizer]#274/7306;Peipei Zhou [organizer]#150/9436	https://hipchips.github.io/isca2023/
+2023b	session	Programme		https://hipchips.github.io/isca2023/
+2023b	keynote	Modular, Distributed, and Hybrid Systems with Quantum Chiplet	Frederic T. Chong#c/FTChong	https://hipchips.github.io/isca2023/
+2023b	invited	High Performance Die-to-Die PHYs for Chiplets	Syrus Ziai#	https://hipchips.github.io/isca2023/
+2023b	invited	Enable large scale computing with 3D optical chiplet interconnect	Huaiyu Meng#225/4568	https://hipchips.github.io/isca2023/
+2023b	keynote	Chiplet-Package Co-Design CAD Tools for Heterogeneous-System-in-Package (HeSiP)	Yarui Peng#65/10978	https://hipchips.github.io/isca2023/
+2023b	invited	Large Scale Generative Inference Acceleration with Chiplets and In-Memory Compute	Jayaprakash Balachandran#121/3284	https://hipchips.github.io/isca2023/
+2023b	invited	Chiplet Usecases in Consumer Electronics: Opportunities and Challenges	Sunil Gupta#	https://hipchips.github.io/isca2023/
+2023b	keynote	Physical Assurance of Microelectronics from Chiplets to Systems	Navid Asadizanjani#135/5396	https://hipchips.github.io/isca2023/
+2023b	invited	Introducing ACC 1.0: Advanced Cost-driven Chiplet Interface Standard	Kaisheng Ma#133/4053	https://hipchips.github.io/isca2023/
+2023b	invited	Monitoring High Density D2D Interconnect	Nir Sever#409/8388	https://hipchips.github.io/isca2023/
+2023b	invited	A chiplet based SmartNIC platform using an open die to die standard (BoW)	Suresh Subramaniam#	https://hipchips.github.io/isca2023/
+2023b	invited	CXL-enabled systems start their roots on a die!	Siamak Tavallaei#430/6812	https://hipchips.github.io/isca2023/
+2023b	invited	Chiplet Security Threat Analysis	Durgesh Srivastava#20/11178	https://hipchips.github.io/isca2023/
+2023b	invited	Universal Chiplet Interconnect Express (UCIe): An open standard approach for constructing future SoCs	Debendra Das Sharma#79/2400	https://hipchips.github.io/isca2023/
+2023b	invited	New and Open Chiplet Ecconomy	Bapi Vinnakota#31/5271	https://hipchips.github.io/isca2023/
+2024	session	Organizers		https://hipchips.github.io/micro2024
+2024	talk	Organizing committee	Weifeng Zhang [organizer]#19/949-3;Peipei Zhou [organizer]#150/9436;Dharmesh Jani [organizer]#274/7306;Chester Park [organizer]#74/8604;Prudhvi Nethi [organizer]#	https://hipchips.github.io/micro2024
+2024	session	Programme		https://hipchips.github.io/micro2024
+2024	keynote	The Evolution and Impact of Digital Computing Demand on the Semiconductor Industry	Arindam Mallik#70/2885	https://hipchips.github.io/micro2024
+2024	invited	Pre-RTL Simulation Based Design Space Exploration for Multi-chiplet Dataflows	Fitzgerald Park#37/10891-1	https://hipchips.github.io/micro2024
+2024	invited	Interconnection Network Architecture based on Advanced Packaging: From Chiplets to Systems	Kaisheng Ma#133/4053	https://hipchips.github.io/micro2024
+2024	invited	CHIPS NAPMP: Leveraging Advanced Packaging for Chiplets	Bapi Vinnakota#31/5271	https://hipchips.github.io/micro2024
+2024	keynote	AI for 3D Heterogeneous Integration of Everything: Digital, Analog, RF, Photonics, and beyond	David Z. Pan#p/DavidZhigangPan	https://hipchips.github.io/micro2024
+2024	invited	Silicon Dreams: Towards the AI Singularity	Dharmesh Jani#274/7306	https://hipchips.github.io/micro2024
+2024	invited	Overcoming Manufacturing and Packaging Challenges for Chiplet Integration: A Small Company's Perspective	Durgesh Srivastava#20/11178	https://hipchips.github.io/micro2024
+2024	invited	Connecting XPUs using Optical Compute Interconnect Chiplets	Saeed Fathololoumi#265/1248	https://hipchips.github.io/micro2024
+2024	keynote	Ultra Accelerator Link (UALink)	Nathan Kalyanasundharam#58/879	https://hipchips.github.io/micro2024
+2024	invited	UCIe 2.0: Progress towards open chiplet ecosystem	Debendra Das Sharma#79/2400	https://hipchips.github.io/micro2024
+2024	invited	Cross-Layer Co-Design and Design Automation Toward Reconfigurable, Robust, and Secure Heterogeneous Electronic-Photonic AI	Jiaqi Gu#147/1190-2	https://hipchips.github.io/micro2024
+2024	invited	TACOS: Topology-Aware Collective Algorithm Synthesizer for Diverse AI Platforms	Tushar Krishna#50/2421	https://hipchips.github.io/micro2024
+2024	invited	Hardware Diagnostics: Spanning Hardware Lifecycle for Silicon through Clusters	Venkat Ramesh#377/3723	https://hipchips.github.io/micro2024
+2024	keynote	Advanced Packaging Technology for Chiplet and Heterogeneous Integration	Lihong Cao#119/9232	https://hipchips.github.io/micro2024
+2024	invited	InC2: Design of Interconnection Systems for Composable Chiplet Architectures	Srikant Bharadwaj#232/0137	https://hipchips.github.io/micro2024
+2024	invited	3D Chiplet Technologies for AR Applications	Koichi Yamaguchi#78/2193	https://hipchips.github.io/micro2024
+2024	invited	Using NVIDIA MATHS for Silicon Lifecycle Management: From Wafer Probe to In-System Test and RMA	Mahmut Yilmaz#30/3263	https://hipchips.github.io/micro2024
+2024	talk	Polymorphic Architecture: from chiplets to large-scale computing clusters	Weifeng Zhang#19/949-3	https://hipchips.github.io/micro2024
+2025	session	Organizers		https://hipchips.github.io/micro2025
+2025	talk	Organizing committee	Chester Park [organizer]#74/8604;Weifeng Zhang [organizer]#19/949-3;Dharmesh Jani [organizer]#274/7306	https://hipchips.github.io/micro2025
+2025	session	Programme		https://hipchips.github.io/micro2025
+2025	keynote	Chiplet-Based Architectures for Next-Generation Automotive Systems	Arindam Mallik#70/2885	https://hipchips.github.io/micro2025
+2025	invited	Design space exploration with reinforcement learning for multi-die dataflows based on network simulator NetTLMSim	Fitzgerald Park#37/10891-1	https://hipchips.github.io/micro2025
+2025	invited	Democratizing the Chiplet Ecosystem	Anu Ramamurthy#	https://hipchips.github.io/micro2025
+2025	invited	D2D interconnects for Wearable devices	Dinesh Patil#49/4093	https://hipchips.github.io/micro2025
+2025	keynote	The Rapid and Continued Evolution of Chiplet Technologies	Gabriel H. Loh#03/2782	https://hipchips.github.io/micro2025
+2025	invited	Challenges of Chiplet for Mobile Application	Kyoungmin Lee#	https://hipchips.github.io/micro2025
+2025	invited	Building Chiplet Ecosystem: Introducing Polar Bear Hub, NPU and GPU Dies	Kaisheng Ma#133/4053	https://hipchips.github.io/micro2025
+2025	keynote	Scalable 3D Compute-in/near-Memory Systems with Reusable Active Interposer	Chixiao Chen#125/2452	https://hipchips.github.io/micro2025
+2025	invited	UALink update	Doyoung Kim#	https://hipchips.github.io/micro2025
+2025	invited	Why need chiplet technology and how to implement for AI-driven memory applications?	Minsoon Hwang#130/2423	https://hipchips.github.io/micro2025
+2025	invited	Chiplet Unleashed: The Hidden Cost of D2D in AI Accelerators	Olivia Wu#	https://hipchips.github.io/micro2025
+2025	keynote	UCIe 3.0: Chiplet Innovation with a backwards compatible open standard	Debendra Das Sharma#79/2400	https://hipchips.github.io/micro2025
+2025	invited	High Bandwidth Flash Implication to AI Workloads	Mahesh Maddury#387/0574	https://hipchips.github.io/micro2025
+2025	panel	Democratizing the chiplet architecture: what are the challenges?	Chester Park [moderator]#74/8604;Arindam Mallik [panelist]#70/2885;Minsoon Hwang [panelist]#130/2423;Gabriel H. Loh [panelist]#03/2782;Chixiao Chen [panelist]#125/2452;Weifeng Zhang [panelist]#19/949-3;Olivia Wu [panelist]#	https://hipchips.github.io/micro2025
+2025	talk	AI Computing Morphability vs. Sustainability: from chiplet, server, to super node	Weifeng Zhang#19/949-3	https://hipchips.github.io/micro2025

@@ -1,0 +1,31 @@
+# HiPChips 2022 (1st HiPChips), held with ISCA 2022
+# source: https://hipchips.github.io/isca2022/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd} [organizer]; Dharmesh Jani {Dharmesh Jani Dblpchexhdag} [organizer]; Michael B. Taylor {Michael B. Taylor Dblpajxdfgi} [organizer]; Yuan Xie {Yuan Xie Dblpxxyuanxie} [organizer]
+@session Programme | 
+@keynote Memory Centric Computing | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Chiplet-based Waferscale Computing | Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}
+@talk OCP Open Domain Specific Architecture (ODSA): Approach to Creating Open Chiplet Ecosystem under OCP | Bapi Vinnakota {Bapi Vinnakota Dblpdbxfchb}; Dharmesh Jani {Dharmesh Jani Dblpchexhdag}
+@talk OCP ODSA's Bunch of Wire (BoW) Interface for Die to Die Applications | Bapi Vinnakota {Bapi Vinnakota Dblpdbxfchb}; Elad Alon {Elad Alon Dblpfjxffgb}; Jayaprakash Balachandran {Jayaprakash Balachandran Dblpbcbxdcie}
+@talk Redefining Computing Architecture Boundaries with Off-Package Chiplets - An Energy Centric Computing Perspective | Allan Cantle {Allan Cantle Dblphcxfejf}
+@talk HALO: a compiler framework for heterogeneous chiplet architectures with near-zero interconnect latencies | Weiming Zhao {Weiming Zhao Dblpfgxdade}; Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd}
+@keynote The Case for a Universal Chiplet Revolution | Cliff Young {Cliff Young Dblpgexbcei}; Rohit Mittal {Rohit Mittal Dblpddxdjg}
+@talk HPC/AI system opportunity with integrated photonics chiplets | Eduard Roytman {Eduard Roytman Dblpjgxbadfa}
+@talk What is the right Die-to-Die Interface? A Comparison Study | Shahab Ardalan {Shahab Ardalan Dblpjfxdfhc}; Bapi Vinnakota {Bapi Vinnakota Dblpdbxfchb}; Tawfik Arabi {Tawfik Arabi Dblpehxihef}; Elad Alon {Elad Alon Dblpfjxffgb}
+@talk Heterogeneous Chiplet-based Architecture for In-Memory Acceleration of DNNs | Gokul Krishnan {Gokul Krishnan Dblpbfbxbbgf}; Yu Cao {Yu Cao Dblpgixgfgdyb}
+@talk Dual-Stripline Configuration for Efficient Signal Routing in the Bunch-of-Wires (BOW) Interface | Shalabh Gupta {Shalabh Gupta Dblpbixhec}
+@talk Design Space for Chiplet IO | Ken Chang {Ken Chang Dblpecxbacfe}
+@talk Software-defined Design for Systems of Chiplets | Duncan W. Haldane {Duncan W. Haldane Dblpbcdxghdg}
+@keynote Chiplet's March to the 3D V-Cache and Beyond | John J. Wuu {John J. Wuu Dblpdgxbacff}; Raja Swaminathan {Raja Swaminathan Dblpdbgxdbie}
+@talk Configurable IO Chiplet Architecture | Rishi Chugh
+@talk Hyperscaler use cases and challenges for heterogeneous integration | Ravi Agarwal {Ravi Agarwal Dblpbdbxicdf}; Dharmesh Jani {Dharmesh Jani Dblpchexhdag}
+@talk Glass Interposer Integration of Logic and Memory Chiplets: PPA and Power/Signal Integrity Benefits | Sung Kyu Lim {Sung Kyu Lim Dblpfixccdf}; Ravi Agarwal {Ravi Agarwal Dblpbdbxicdf}
+@talk Chiplets and Sustainability | Srilatha Manne {Srilatha Manne Dblpihxfach}; Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}
+@keynote Chiplets open the world of collaboration | Bob Brennan {Bob Brennan Dblpjjxjcd}
+@talk Cost-Aware Exploration for Chiplet-Based Architecture with Advanced Packaging Technologies | Tianqi Tang {Tianqi Tang Dblpbgaxbgbgyb}; Yuan Xie {Yuan Xie Dblpxxyuanxie}
+@talk Designing and Pathfinding Scale-out Chiplet Based Systems | Puneet Gupta {Puneet Gupta Dblpagxbdidyb}
+@talk Using In-Chip Monitoring and Deep Data Analytics for High Bandwidth Die-to-Die Characterization | Alex Burlak {Alex Burlak Dblpcebxifde}
+@talk High-Bandwidth Density, Energy-Efficient, Short-Reach Signaling that Enables Massively Scalable Parallelism | John Wilson {John Wilson Dblpcgxcjfd}
+@talk The Road to Data Center Power Efficiency | Tawfik Arabi {Tawfik Arabi Dblpehxihef}; Anshuman Mittal

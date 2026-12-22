@@ -1,0 +1,16 @@
+# HiPChips 2023 (2nd HiPChips), held with HPCA 2023
+# source: https://hipchips.github.io/hpca2023/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd} [organizer]; Dharmesh Jani {Dharmesh Jani Dblpchexhdag} [organizer]; Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba} [organizer]
+@session Programme | 
+@talk Chiplets for AI/ML: challenges and opportunities | Dharmesh Jani {Dharmesh Jani Dblpchexhdag}
+@invited Optical Network-on-Chip for large scale chiplet architectures | Huaiyu Meng {Huaiyu Meng Dblpccfxefgi}
+@invited A Scalable Methodology for Designing Efficient Interconnection Network of Chiplets | Kaisheng Ma {Kaisheng Ma Dblpbddxeafd}
+@invited Challenges and Obstacles to Overcome to Reach Chiplet Nirvana | Nathan Kalyanasundharam {Nathan Kalyanasundharam Dblpfixihj}; John J. Wuu {John J. Wuu Dblpdgxbacff}
+@invited Building Heterogeneous Chiplets with AMBA Interconnects | Jeff Defilippi
+@invited Universal Chiplet Interconnect Express (UCIe): An open standard for innovations at the package level | Debendra Das Sharma {Debendra Das Sharma Dblphjxceaa}
+@invited Next Generation Co-Packaged Optics for Future Disaggregated AI System | Sajjad Moazeni {Sajjad Moazeni Dblpbefxfeab}
+@invited Establishing a New Open Chiplet Economy | Cliff Grossner
+@talk Enabling Polymorphic AI Architecture via Composable Chiplet Technologies | Weifeng Zhang {Weifeng Zhang Dblpbjxjejyd}
